@@ -1,7 +1,7 @@
 # Hi there!!
 
-## 🐍 snake eating my contributions graph :D
-### 🐍 My Contribution Snake
+### 🐍 snake eating my contributions graph :D
+
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FirstNameLastName13/FirstNameLastName13/output/github-contribution-grid-snake-dark.svg">

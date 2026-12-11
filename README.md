@@ -30,7 +30,7 @@
 
 ### Languages:
 
-🐍 Currently just Python :)
+🐍 Currently just Python :)  
 
 ### Tools:
 

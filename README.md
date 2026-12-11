@@ -12,7 +12,7 @@
 
 ### I'm **FirstNameLastName13**  ✨ 
 
-🤔 I'm a student in high school
+🤔 I'm a high school student
 
 🚀 I'm just a beginner programmer.. so far :)
 
